@@ -1,0 +1,59 @@
+﻿Group	English	French	Russian	Chinese	Chinese_Trad	German	Spanish	Default ingredients
+Ornamental plants	Small fir	Petit sapin	Маленькая ель	小冷杉	小冷杉	Kleine Tanne	Abeto pequeño	1 × FirCone
+Ornamental plants	Dead fir sapling	Petit sapin mort	Мёртвый саженец ели	枯冷杉苗	枯冷杉苗	Toter Tannensetzling	Abeto joven seco	1 × FirCone
+Tree saplings	Snow fir I	Sapin enneigé I	Снежная ель I	积雪冷杉 I	積雪冷杉 I	Schneetanne I	Abeto nevado I	1 × FirConeFrost
+Tree saplings	Snow fir II	Sapin enneigé II	Снежная ель II	积雪冷杉 II	積雪冷杉 II	Schneetanne II	Abeto nevado II	1 × FirConeFrost
+Ornamental plants	Small snow fir	Petit sapin enneigé	Маленькая снежная ель	小积雪冷杉	小積雪冷杉	Kleine Schneetanne	Abeto nevado pequeño	1 × FirConeFrost
+Tree saplings	Old pine	Pin ancien	Старая сосна	老松树	老松樹	Alte Kiefer	Pino viejo	1 × PineCone
+Tree saplings	Snow pine	Pin enneigé	Снежная сосна	积雪松树	積雪松樹	Schneekiefer	Pino nevado	1 × PineCone
+Tree saplings	Dead snow pine	Pin mort enneigé	Мёртвая снежная сосна	积雪枯松	積雪枯松	Tote Schneekiefer	Pino nevado seco	1 × PineCone
+Ornamental plants	Small beech I	Petit hêtre I	Маленький бук I	小山毛榉 I	小山毛櫸 I	Kleine Buche I	Haya pequeña I	1 × BeechSeeds
+Ornamental plants	Small beech II	Petit hêtre II	Маленький бук II	小山毛榉 II	小山毛櫸 II	Kleine Buche II	Haya pequeña II	1 × BeechSeeds
+Tree saplings	Birch I	Bouleau I	Берёза I	桦树 I	樺樹 I	Birke I	Abedul I	1 × BirchSeeds
+Tree saplings	Birch II	Bouleau II	Берёза II	桦树 II	樺樹 II	Birke II	Abedul II	1 × BirchSeeds
+Tree saplings	Autumn birch I	Bouleau d’automne I	Осенняя берёза I	秋桦树 I	秋樺樹 I	Herbstbirke I	Abedul otoñal I	1 × BirchSeeds
+Tree saplings	Autumn birch II	Bouleau d’automne II	Осенняя берёза II	秋桦树 II	秋樺樹 II	Herbstbirke II	Abedul otoñal II	1 × BirchSeeds
+Tree saplings	Ancient tree	Arbre ancien	Древнее дерево	古树	古樹	Uralter Baum	Árbol ancestral	1 × AncientSeed
+Ornamental plants	Giant swamp tree	Arbre géant du marais	Гигантское болотное дерево	巨型沼泽树	巨型沼澤樹	Riesiger Sumpfbaum	Árbol gigante del pantano	20 × ElderBark
+Ornamental plants	Dark swamp tree	Arbre sombre du marais	Тёмное болотное дерево	黑暗沼泽树	黑暗沼澤樹	Dunkler Sumpfbaum	Árbol oscuro del pantano	20 × ElderBark
+Ornamental plants	Giant root	Racine géante	Гигантский корень	巨根	巨根	Riesenwurzel	Raíz gigante	10 × ElderBark
+Ornamental plants	Small Yggdrasil shoot	Petite pousse d’Yggdrasil	Малый побег Иггдрасиля	小世界树嫩枝	小世界樹嫩枝	Kleiner Yggdrasil-Trieb	Brote pequeño de Yggdrasil	1 × YggdrasilWood + 2 × Wood
+Tree saplings	Yggdrasil shoot I	Pousse d’Yggdrasil I	Побег Иггдрасиля I	世界树嫩枝 I	世界樹嫩枝 I	Yggdrasil-Trieb I	Brote de Yggdrasil I	1 × Sap
+Tree saplings	Yggdrasil shoot II	Pousse d’Yggdrasil II	Побег Иггдрасиля II	世界树嫩枝 II	世界樹嫩枝 II	Yggdrasil-Trieb II	Brote de Yggdrasil II	1 × Sap
+Tree saplings	Yggdrasil shoot III	Pousse d’Yggdrasil III	Побег Иггдрасиля III	世界树嫩枝 III	世界樹嫩枝 III	Yggdrasil-Trieb III	Brote de Yggdrasil III	1 × Sap
+Tree saplings	Ashwood I	Frêne I	Ясень I	白蜡树 I	白蠟樹 I	Esche I	Fresno I	1 × BeechSeeds + 1 × SulfurStone
+Tree saplings	Ashwood II	Frêne II	Ясень II	白蜡树 II	白蠟樹 II	Esche II	Fresno II	1 × BeechSeeds + 1 × SulfurStone
+Tree saplings	Ashwood III	Frêne III	Ясень III	白蜡树 III	白蠟樹 III	Esche III	Fresno III	1 × BeechSeeds + 1 × SulfurStone
+Tree saplings	Ashwood IV	Frêne IV	Ясень IV	白蜡树 IV	白蠟樹 IV	Esche IV	Fresno IV	1 × BeechSeeds + 1 × SulfurStone
+Tree saplings	Ashwood V	Frêne V	Ясень V	白蜡树 V	白蠟樹 V	Esche V	Fresno V	1 × BeechSeeds + 1 × SulfurStone
+Tree saplings	Giant ashwood	Frêne géant	Гигантский ясень	巨型白蜡树	巨型白蠟樹	Riesenesche	Fresno gigante	1 × BeechSeeds + 1 × SulfurStone
+Ornamental plants	Ornamental acacia	Acacia d’ornement	Декоративная акация	观赏金合欢	觀賞金合歡	Zierakazie	Acacia ornamental	10 × FineWood
+Renewable patches	Raspberry bush	Framboisier	Куст малины	覆盆子丛	覆盆子叢	Himbeerstrauch	Frambueso	5 × Raspberry
+Renewable patches	Blueberry bush	Myrtillier	Куст черники	蓝莓丛	藍莓叢	Blaubeerstrauch	Arándano	5 × Blueberries
+Renewable patches	Cloudberry bush	Ronce des tourbières	Куст морошки	云莓丛	雲莓叢	Moltebeerstrauch	Mora de los pantanos	5 × Cloudberry
+Renewable patches	Red lingonberry bush	Airellier à baies rouges	Куст брусники	越橘丛	越橘叢	Preiselbeerstrauch	Arándano rojo	5 × Lingonberry
+Renewable patches	Red mushroom patch	Champignons rouges	Красные грибы	红蘑菇丛	紅蘑菇叢	Rote Pilze	Setas rojas	5 × Mushroom
+Renewable patches	Yellow mushroom patch	Champignons jaunes	Жёлтые грибы	黄蘑菇丛	黃蘑菇叢	Gelbe Pilze	Setas amarillas	5 × MushroomYellow
+Renewable patches	Blue mushroom patch	Champignons bleus	Синие грибы	蓝蘑菇丛	藍蘑菇叢	Blaue Pilze	Setas azules	5 × MushroomBlue
+Renewable patches	Smoke puff patch	Vesses-de-loup fumantes	Дымные грибы	烟雾菇丛	煙霧菇叢	Rauchpilze	Setas de humo	5 × MushroomSmokePuff
+Renewable patches	Fiddlehead patch	Crosses de fougère	Побеги папоротника	蕨菜丛	蕨菜叢	Farnsprosse	Brotes de helecho	15 × Fiddleheadfern
+Renewable patches	Thistle patch	Chardons	Чертополох	蓟丛	薊叢	Disteln	Cardos	5 × Thistle
+Renewable patches	Dandelion patch	Pissenlits	Одуванчики	蒲公英丛	蒲公英叢	Löwenzahn	Dientes de león	5 × Dandelion
+Ornamental plants	Meadow bush	Buisson des prairies	Луговой куст	草甸灌木	草甸灌木	Wiesenbusch	Arbusto de pradera	2 × Wood
+Ornamental plants	Plains bush	Buisson des plaines	Равнинный куст	平原灌木	平原灌木	Ebenenbusch	Arbusto de llanura	2 × Wood
+Ornamental plants	Northern bush	Buisson du Grand Nord	Северный куст	北方灌木	北方灌木	Nordischer Busch	Arbusto del norte	3 × Frostwood
+Ornamental plants	Broad bush	Buisson touffu	Широкий куст	宽灌木	寬灌木	Breiter Busch	Arbusto ancho	3 × Wood
+Ornamental plants	Meadow shrub	Arbuste des prairies	Луговой кустарник	草甸矮灌木	草甸矮灌木	Wiesenstrauch	Matorral de pradera	2 × Wood
+Ornamental plants	Plains shrub	Arbuste des plaines	Равнинный кустарник	平原矮灌木	平原矮灌木	Ebenenstrauch	Matorral de llanura	2 × Wood
+Ornamental plants	Ashlands bush I	Buisson des Terres de cendre I	Куст Пепельных земель I	灰烬之地灌木 I	灰燼之地灌木 I	Aschlandbusch I	Arbusto de las Tierras de Ceniza I	3 × Blackwood
+Ornamental plants	Ashlands bush II	Buisson des Terres de cendre II	Куст Пепельных земель II	灰烬之地灌木 II	灰燼之地灌木 II	Aschlandbusch II	Arbusto de las Tierras de Ceniza II	3 × Blackwood
+Ornamental plants	Ashlands fern	Fougère des Terres de cendre	Папоротник Пепельных земель	灰烬之地蕨类	灰燼之地蕨類	Aschlandfarn	Helecho de las Tierras de Ceniza	2 × Wood
+Ornamental plants	Ornamental fiddlehead	Fougère en crosse décorative	Декоративный побег папоротника	观赏蕨芽	觀賞蕨芽	Zierfarnspross	Brote de helecho ornamental	2 × Fiddleheadfern
+Ornamental plants	Glowing mushroom	Champignon luminescent	Светящийся гриб	发光蘑菇	發光蘑菇	Leuchtpilz	Seta luminosa	3 × MushroomYellow
+Vines	Wall grapevine	Vigne murale à raisin	Настенная виноградная лоза	墙面葡萄藤	牆面葡萄藤	Wandrebe	Vid de pared	2 × Wood
+Vines	Ashvine cutting	Bouture de vigne des cendres	Черенок пепельной лозы	灰烬藤插枝	灰燼藤插枝	Aschrebensteckling	Esqueje de vid de ceniza	5 × Vineberry
+Vines	Green vine cutting	Bouture de vigne verte	Черенок зелёной лозы	绿藤插枝	綠藤插枝	Grüner Rebensteckling	Esqueje de vid verde	5 × Vineberry
+Ground cover	Fallen branch	Branche tombée	Упавшая ветка	落枝	落枝	Herabgefallener Ast	Rama caída	5 × Wood
+Ground cover	Snowy branch	Branche enneigée	Заснеженная ветка	积雪树枝	積雪樹枝	Verschneiter Ast	Rama nevada	3 × Frostwood
+Ground cover	Loose stone	Pierre au sol	Камень	散落的石头	散落的石頭	Loser Stein	Piedra suelta	1 × Stone
+Ground cover	Loose flint	Silex au sol	Кремень	散落的燧石	散落的燧石	Loser Feuerstein	Sílex suelto	5 × Flint

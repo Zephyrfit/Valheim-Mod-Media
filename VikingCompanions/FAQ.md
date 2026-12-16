@@ -2,11 +2,13 @@
 
 ## How do I recruit a Viking and start a job?
 
-Look in abandoned houses and cleared Fuling villages. Press **E** to talk, then pay in coins or take a quest marked with a green **?**. Choose **Inventory → Professions**, give the Viking the tools for the job and select **Start working**. Talk to them if a **!** appears.
+Look in abandoned houses and cleared Fuling villages. Press **E** to talk, then pay in coins or take a quest marked with a green **?**. Choose **Inventory → Professions**, give the Viking the tools for the job and select **Start working**. Talk to them if an **!** appears.
+
+To change a companion’s look, bring them along as a follower and press **Shift + E** at a barber station. Drag the preview to rotate it. The gear menu adjusts window scale and background transparency.
 
 ## How do I limit a worker to one resource or one area?
 
-Pick up to five discovered resources under **Priorities**. Pick only copper to send a miner after copper. Clear the list for automatic gathering. On the profession map, draw a green area and choose **Gathering options → Marked areas only**. Red areas are off limits. Map filters only change which icons you see.
+Pick up to five discovered resources under **Priorities**. Pick only copper to send a miner after copper. Clear the list for automatic gathering. On the profession map, draw a green area and choose **Gathering options → Marked areas only**. Red areas are off limits. Choose a shape beside the radius. Map filters only change which icons you see. For woodcutters, toggle **Replant trees** under **Priorities**.
 
 ## How do I choose which chests my workers use?
 
@@ -28,9 +30,11 @@ Extract the .blueprint or .vbuild file into **BepInEx/config/VikingCompanions/Bl
 
 Pick a site, check **Materials** and open **3D preview**. Left-drag the ground to pan or the gold building to move it. Right-drag to orbit, scroll to zoom and hold Alt while right-dragging for fine rotation. Ctrl + scroll changes height. Middle-click fits the foundation to the ground. **Build here** authorises clearing and levelling.
 
-## How do I start a field or add beehives?
+## How do I start a field, add beehives or use a stone oven?
 
 On the farmer’s **Field map**, choose **Lay out a garden**, pick a site and select **Allow here**. Supply a cultivator and seeds. For hives, enable **Camp duties → Build new beehives**. Give the caretaker a hammer and a queen bee for each hive, with ten regular wood per hive nearby and room outdoors.
+
+Leave oven-ready dishes in the caretaker’s bag or an accessible chest. **Camp duties → Bake prepared dishes** starts enabled. Your caretakers collect their own batches. Take out any food you put in yourself.
 
 ## How do I locate or restart a companion?
 

@@ -16,6 +16,12 @@ Open **Inventory** to lend equipment and pack provisions. A padlock identifies a
 
 Click the pencil beside their name to rename them, pick a map portrait or choose how they fight. With **GooCosmetics** installed, select a piece of equipment and choose **Appearance**.
 
+### Visit the barber
+
+Bring a follower close to a barber station. Use **E** for yourself or **Shift + E** for **Style a companion**. Choose a follower, edit their name, sex, skin tone, hair or beard and drag the portrait to rotate it. Confirm to keep the changes. Clearing the name restores the original.
+
+Open the gear menu beside the name to change the window scale or background transparency. The window resizes when you release the slider. Drag the title to move it.
+
 ### Default controls
 
 | Default control | What you can do |
@@ -27,7 +33,7 @@ Click the pencil beside their name to rename them, pick a map portrait or choose
 | **Drag a stack outside both inventories** | Drop an unlocked stack from the companion’s pack |
 | **Hold E** while facing a bed | Assign it to the Viking named on screen |
 | **J** while aiming at a cartography table | Open your companion roster |
-| **F8** | Change shortcuts, map options, voices and personal settings |
+| **F8** | Change shortcuts, map options, voices and personal settings. Rebind this key under **Controls and following → Companion settings**. |
 
 ## Professions and tools
 
@@ -37,19 +43,19 @@ Open **Inventory → Professions**, choose a trade and give the **Start working*
 
 | Profession | What to give them | What they do |
 | --- | --- | --- |
-| Woodcutter | Axe and tree seeds | Fell trees, split logs, clear stumps and replant. You can switch replanting off for each worker. |
+| Woodcutter | Axe and tree seeds | Fell trees, split logs, clear stumps and replant. Switch **Replant trees** off under **Priorities** for any woodcutter. |
 | Miner | Pickaxe, optional Wishbone | Work through a deposit, gather loose flint and mark buried ore they detect. |
 | Gatherer | Access to wild plants you have discovered | Pick berries, mushrooms, thistles, vegetables and seeds, gather wild crops and empty sap extractors. |
 | Hunter | A bow and arrows, a knife or other weapons | Follow recent sightings, stalk game and bring back meat, hides and trophies. |
 | Fisher | Rod and suitable bait | Search the coast or river for fish, remember species and return to promising spots. |
 | Farmer | Cultivator, seeds and an optional scythe | Prepare plots, plant, harvest by hand or in swathes and grow a portion of the crop for seeds. |
-| Camp caretaker | Tools, supplies and a building plan | Build, repair, tend fires and hives, make charcoal, supply smelters, brew mead and sort storage. |
+| Camp caretaker | Tools, supplies and a building plan | Build, repair, tend fires and hives, make charcoal, supply smelters, brew mead, bake prepared dishes and sort storage. |
 
 ### Tell them where to work
 
-**Priorities** lets you select up to five discovered resources in order. Clear the list for automatic gathering. On a miner’s or woodcutter’s map, **Filters → Hide all** lets you reveal just the materials you want to see. Filters only change the map.
+**Priorities** lets you select up to five discovered resources in order. Clear the list for automatic gathering. On a gatherer’s, miner’s or woodcutter’s map, **Filters → Hide all** lets you reveal just the materials you want to see. Filters only change the map.
 
-Open **Work territory** to place a marker. Right-drag it to move it. Scroll to zoom and left-drag to pan. Under **Gathering options**, choose how far your worker can roam.
+Open **Work territory** to place a marker. Use the button beside the radius to choose a circle, square or rectangle. Right-drag a marker to move it. Scroll to zoom and left-drag to pan. Under **Gathering options**, choose how far your worker can roam.
 
 - **Marked areas only** keeps harvesting inside green work areas.
 - **Prefer marked areas** lets a worker look elsewhere when nothing in green areas is accessible.
@@ -82,6 +88,12 @@ Open **Camp map → Camp duties** to divide tasks among caretakers. For example,
 Enable **Build new beehives** and give your caretaker a hammer and a queen bee for each hive. Leave ten regular wood per hive within reach and allow room in the open air. Queens you hand over tell the caretaker to expand an existing apiary even if there is already plenty of honey. **Harvest honey** is a separate duty.
 
 To teach a caretaker a mead, prepare its base or start a batch yourself. Keep at least one bottle in a camp chest. At one to three bottles (default), the caretaker uses the camp’s ingredients, mead station and sheltered fermenter to refill the supply. They rotate drinks and favour those you consume most. If a variety runs out, start its next batch yourself. The host can adjust or disable automatic brewing in F8.
+
+### Bake prepared dishes
+
+Leave dough or other oven-ready dishes in the caretaker’s bag or an accessible chest. **Camp map → Camp duties → Bake prepared dishes** is on by default. If refuelling is off, the caretaker only starts a batch when the oven has enough fuel.
+
+Your caretakers can collect each other’s batches. Take out any food you put in yourself. If you switch baking off during a batch, collect it before it burns.
 
 ## Fields and replanting
 
@@ -150,6 +162,8 @@ During a raid on your base, nearby companions can interrupt their work to help a
 When you enter a dungeon, cave, burial chamber or crypt, followers stand guard outside. They resume following when you return to the entrance unless you have given them a different order. Companions already at work or holding a post keep their orders.
 
 Followers take a seat when you board. When a serpent surfaces, your archer can shoot from the moving deck and return to their bench. A Viking swept overboard swims for the ladder. Crew attacks spare the hull. Choose **Guard the boat** for covering fire when you go ashore. Near a workbench or campfire, choose **Guard the base**. Hold **Ctrl** to give a guard order to all followers. Rebind it in F8.
+
+[![A Viking archer faces a sea serpent from a karve. A companion swims back to the ship’s ladder.](https://raw.githubusercontent.com/Zephyrfit/Valheim-Mod-Media/34076261ad907f72b8ece0fbe8b8ea9a3dfb9d46/VikingCompanions/crew-at-sea.jpg)](https://raw.githubusercontent.com/Zephyrfit/Valheim-Mod-Media/34076261ad907f72b8ece0fbe8b8ea9a3dfb9d46/VikingCompanions/crew-at-sea.jpg)
 
 ### Portals
 

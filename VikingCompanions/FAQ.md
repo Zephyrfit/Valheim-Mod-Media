@@ -8,19 +8,27 @@ To change a companion’s look, bring them along as a follower and press **Shift
 
 ## How do I limit a worker to one resource or one area?
 
-Pick up to five discovered resources under **Priorities**. Pick only copper to send a miner after copper. Clear the list for automatic gathering. On the profession map, draw a green area and choose **Gathering options → Marked areas only**. Red areas are off limits. Choose a shape beside the radius. Map filters only change which icons you see. For woodcutters, toggle **Replant trees** under **Priorities**.
+Pick up to five discovered resources under **Priorities**. Pick only copper to send a miner after copper. Clear the list for automatic gathering. On the profession map, draw a green area and choose **Gathering options → Marked areas only**. Red areas are off limits. Choose a shape beside the radius. Map filters only change which icons you see. For woodcutters, toggle **Replant trees** under **Priorities**. Fish pins show recent sightings for up to 90 seconds. Fishers remember productive shores after the pins disappear.
+
+Open **Pickup filters** from the companion’s map or inventory settings. Search by name, pick a biome or choose a creature family whose drops you want to skip. Use **Summary** to remove an exclusion and **Apply** to save. Filters stay with the Viking across jobs and follow orders. To apply a change to your whole crew, press **J** at a cartography table and choose **Pickup filters → Apply to all**.
 
 ## How do I choose which chests my workers use?
 
-Open a player-built chest and click the profession icons. Workers prefer accessible assigned storage. The pale blue outline on each map shows where they can also use your unassigned chests. It follows connected buildings around home and work. Change **Unload across the camp** under **Gathering options** or on the farmer’s **Field map**. Caretakers use **Camp duties → Extended camp supplies**.
+Open a player-built chest and click the profession icons. Use the **red cross** to reserve a chest or barrel for players. Select it again to restore the previous trade assignments. The pale blue outline on each map shows where they can also use your unassigned chests. It follows connected buildings around home and work. Change **Unload across the camp** under **Gathering options** or on the farmer’s **Field map**. Caretakers use **Camp duties → Extended camp supplies**.
+
+On the profession map, open **Camps**, select a light purple area and choose **Set main camp here**. The main camp turns blue. Each companion has one main camp. A farmer keeps the same field.
+
+To separate goods within one profession, leave a sample in each chest. Put meat, hides and trophies in separate hunting chests. Tree seeds and crop seeds can share a farmer’s seed chest. Keep vegetables separate. Workers can reserve space as they approach a chest. You can open or fill it at any time.
 
 ## Why is my worker still carrying a harvest?
 
-Workers normally unload at 95% of weight or bag capacity, or sooner if the next item will not fit. Check that the right chest has room and that the worker can reach it. Ask **Any news?** for totals since your last report. Gear and personal supplies stay in the pack.
+Talk to the worker to distinguish a temporary reservation from a full chest, an inaccessible route or a label mismatch. For a reservation, let the other worker finish. For a blocked entrance, clear a walkable path to the chest.
+
+Workers normally unload at 95% of weight or bag capacity, or sooner if the next item will not fit. At full weight they can set down part of their harvest before heading home. Check that the right chest has room and that the worker can reach it. Ask **Any news?** for totals since your last report. Gear and personal supplies stay in the pack.
 
 ## How do I recover piles or emergency chests?
 
-Check the profession map and ask **Bring me what you set aside.** A camp caretaker can collect reserves from the entire crew. Workers leave player-built chests intact. To turn off emergency chest building, press **J** at a cartography table and open the gear menu.
+Choose **Store your supplies at camp** in the worker’s dialogue or **Store all my companions’ supplies at camp** with a caretaker. Assign storage to the relevant trade. If you have no assigned chest for that trade, place a sample of each item in an unassigned chest. When storage fills up, a caretaker with a hammer can add full stacks beside matching piles you built at camp. Workers leave player-built chests intact. To turn off emergency chest building, press **J** at a cartography table and open the gear menu.
 
 ## Where do I put custom building plans?
 
@@ -43,6 +51,8 @@ Press **J** at a cartography table. Left-click **View map** for a location ping 
 ## How do I direct followers in combat?
 
 Aim at an enemy and double-tap Alt. Only your followers receive the order. Double-tap **E** away from an object to recall them. Use **F8** to change the shortcuts, targeting marker, off-screen arrows, voices and map options.
+
+Followers in automatic formation can approach from different sides, cover a threatened archer or injured companion and fall back together. They need a safe path and enough stamina. A melee fighter can wait outside a large enemy’s swing before closing in.
 
 ## What should I install and back up in multiplayer?
 
